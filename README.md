@@ -133,7 +133,7 @@ See `requirements.txt`. Core dependencies:
 
 ## Status
 
-🔒 **Patent Pending** — Core algorithmic contributions are under patent protection.
+🔒 **Patent Published** — Core algorithmic contributions are under patent protection.
 
 ---
 
